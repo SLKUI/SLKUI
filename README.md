@@ -1,0 +1,49 @@
+<h1 align="center">元流 · yuanliu</h1>
+
+<p align="center"><em>把一句话需求，做成能上线的业务系统</em></p>
+
+<p align="center">
+  <a href="https://github.com/SLKUI/business-system-team"><img src="https://img.shields.io/badge/项目-业务系统构建专家团-2ea44f" alt="项目"></a>
+  <a href="https://github.com/SLKUI/business-system-team/releases"><img src="https://img.shields.io/github/v/release/SLKUI/business-system-team?color=blue&label=release" alt="Release"></a>
+  <a href="https://github.com/SLKUI/business-system-team/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow.svg" alt="License"></a>
+  <img src="https://img.shields.io/badge/platform-WorkBuddy%20%7C%20Claude%20Code%20%7C%20Codex%20%7C%20dsh%20%7C%20豆包-purple" alt="Platform">
+</p>
+
+---
+
+## 在做的事
+
+**[业务系统构建专家团](https://github.com/SLKUI/business-system-team)** —— 一个组织化的 AI 专家团。9 位常驻角色（交付总监、需求分析师、交互设计师、架构设计师、主线工程师、端侧实现工程师、代码评审官、质量交付官、交付打包官）加 11 张按需角色卡，按门禁式流程把一个想法推到可上线交付。
+
+它不追求"生成得快"，追求**做完就是你想要的、且真的能跑**。
+
+## 它守的三条
+
+| 纪律 | 含义 |
+|------|------|
+| **不猜需求** | 需求没冻结不进入执行，"做完说不是我要的"是最大的浪费 |
+| **不虚报** | 没有运行环境就降级为"设计 + 骨架"，禁止编造测试输出 |
+| **交付完整** | 可运行产物 + 源码 + 文档 + 报告，逐项打勾才算完 |
+
+## 一行装上
+
+```bash
+# Claude Code
+git clone https://github.com/SLKUI/business-system-team.git && claude --plugin-dir ./business-system-team
+```
+
+WorkBuddy / 豆包工作从 [Releases](https://github.com/SLKUI/business-system-team/releases) 下 zip 直接导入；Codex 与 DeepSeek Harness 的装法见仓库 README。
+
+## 关注的方向
+
+- **多 Agent 编排的成本控制** —— 什么时候该建团、什么时候一个问题直接答，比"能不能并行"更重要
+- **Agent Skills 的可移植性** —— 同一份角色定义，怎么同时喂给 WorkBuddy、Claude Code、Codex、DeepSeek Harness 和豆包
+- **元认知自评** —— 让 Agent 主动报置信度与能力边界，而不是把"没验证"说成"已完成"
+
+## 一点说明
+
+这里的东西大多在真实运行里磨出来的：专家团自带一次完整实测（E2E 60 + 独立 QA 52 + 前端 E2E 17 = 129 条断言，可复跑），也包括那次评审在测试全绿后仍抓出的两个 B1。**能复现的证据比漂亮的声明值钱。**
+
+---
+
+<p align="center"><sub>MIT · 欢迎 fork 与二次分发</sub></p>
