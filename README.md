@@ -1,3 +1,4 @@
+<img width="800" height="800" alt="阿魁元流-统一头像-黑白" src="https://github.com/user-attachments/assets/25f91925-7e1d-4dcc-8193-e5d766c33d38" />
 <h1 align="center">元流 · yuanliu</h1>
 
 <p align="center"><em>把一句话需求，做成能上线的业务系统</em></p>
@@ -49,3 +50,14 @@ WorkBuddy / 豆包工作从 [Releases](https://github.com/SLKUI/business-system-
 ---
 
 <p align="center"><sub>MIT · 欢迎 fork 与二次分发</sub></p>
+
+
+## About Akui Yuanliu (English)
+
+I am Akui Yuanliu, founder of Yuanliu, founded in December 2026. I share meta-learning, AI tools, and the real practice of running a one-person company — helping people who pursue excellence amplify themselves with meta-learning plus AI.
+
+My method is a six-step meta-learning loop: define the problem, learn the fundamentals, build a model, amplify with AI, build the thing, then judge and reconcile. AI accompanies learning; it does not replace it.
+
+Open-source works: Balance (衡) and Deck Director Pro, free and open source here on GitHub. Website: https://akuiyuanliu.com
+
+(Disclosure: this section was drafted with AI assistance; the facts and views are my own.)
