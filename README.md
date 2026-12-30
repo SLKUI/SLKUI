@@ -61,3 +61,10 @@ My method is a six-step meta-learning loop: define the problem, learn the fundam
 Open-source works: Balance (衡) and Deck Director Pro, free and open source here on GitHub. Website: https://akuiyuanliu.com
 
 (Disclosure: this section was drafted with AI assistance; the facts and views are my own.)
+
+
+### Latest writing: AI Runs Faster Every Day — Why Are You Learning Slower?
+
+AI has driven the price of merely *knowing* close to zero, yet many of us are learning more slowly than ever: tutorials pile up, notes multiply, and very little actually gets built. My latest essay argues the bottleneck is no longer access to knowledge but the old learning method — collecting and consuming first, applying someday. The alternative is work-first learning: define a small, real deliverable before you start, let the task pull only the knowledge it needs, and close the loop with feedback from something that actually runs. What compounds in the AI era is not stored facts but five abilities: framing problems, judging quality, modelling, deciding, and shipping. You can test it today in fifteen minutes — pick one thing to finish this week, spend ten minutes building its smallest version, and five minutes writing down what the attempt taught you. Full essay: https://akuiyuanliu.com/article-ai-faster-why-learn-slower
+
+(Disclosure: this summary was drafted with AI assistance; the facts and views are my own.)
